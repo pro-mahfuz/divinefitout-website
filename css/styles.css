@@ -875,7 +875,7 @@ body.page-home {
 
 .chip::before {
   content: attr(data-chip-label);
-  color: var(--accent-deep);
+  color: #ffffff;
   font-weight: 800;
 }
 
