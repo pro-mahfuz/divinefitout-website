@@ -66,14 +66,17 @@ html[data-market="kw"] .market-switcher a[aria-current="page"] {
 
 html[data-market="kw"] .site-header {
   top: 0;
-  background: rgba(255, 255, 255, 0.84);
-  border-bottom-color: rgba(16, 27, 39, 0.08);
-  box-shadow: 0 10px 34px rgba(16, 27, 39, 0.07);
+  background: rgba(243, 246, 248, 0.76);
+  border-bottom-color: rgba(16, 27, 39, 0.06);
+  box-shadow: none;
   backdrop-filter: blur(22px) saturate(145%);
 }
 
 html[data-market="kw"] .header-wrap {
-  min-height: 5.6rem;
+  min-height: 5.25rem;
+  border-color: rgba(16, 27, 39, 0.09);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 16px 42px rgba(15, 29, 43, 0.11);
 }
 
 html[data-market="kw"] .brand-text {
@@ -89,11 +92,17 @@ html[data-market="kw"] .main-nav a[data-nav-link] {
   border-radius: 12px;
 }
 
+html[data-market="kw"] .main-nav > ul {
+  border-color: rgba(16, 27, 39, 0.07);
+  background: rgba(233, 237, 241, 0.62);
+}
+
 html[data-market="kw"] .main-nav a[data-nav-link]:hover,
 html[data-market="kw"] .main-nav a[data-nav-link]:focus-visible,
 html[data-market="kw"] .main-nav a[data-nav-link][aria-current="page"] {
   color: var(--accent);
-  background: rgba(138, 21, 56, 0.07);
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(15, 29, 43, 0.09);
 }
 
 html[data-market="kw"] .submenu {
