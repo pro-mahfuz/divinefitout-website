@@ -1885,15 +1885,18 @@ html[data-market="kw"] .page-kw-home-modern .home-feature-hero .hero-trust .chip
 }
 
 html[data-market="kw"] .page-kw-home-modern .home-feature-hero .hero-trust .chip:nth-child(1) {
-  background: linear-gradient(135deg, rgba(24, 105, 128, 0.94), rgba(40, 151, 148, 0.88));
+  background: linear-gradient(135deg, rgb(11 170 215), rgba(40, 151, 148, 0.88));
+  color: #ffffff;
 }
 
 html[data-market="kw"] .page-kw-home-modern .home-feature-hero .hero-trust .chip:nth-child(2) {
-  background: linear-gradient(135deg, rgba(133, 23, 67, 0.95), rgba(183, 58, 101, 0.9));
+  background: linear-gradient(135deg, rgb(225 41 114 / 95%), rgba(183, 58, 101, 0.9));
+  color: #ffffff;
 }
 
 html[data-market="kw"] .page-kw-home-modern .home-feature-hero .hero-trust .chip:nth-child(3) {
-  background: linear-gradient(135deg, rgba(154, 100, 30, 0.95), rgba(201, 150, 65, 0.9));
+  background: linear-gradient(135deg, rgb(237 157 53 / 95%), rgba(201, 150, 65, 0.9));
+  color: #ffffff;
 }
 
 html[data-market="kw"] .page-kw-home-modern .home-feature-hero .hero-visual-note,
